@@ -1,0 +1,64 @@
+{
+  "caption": "點解覺得呢張相咁啱配一首廣東歌嘅？",
+  "has_audio": false,
+  "has_image": true,
+  "has_video": false,
+  "item_type": "post",
+  "media": [
+    {
+      "assets": [
+        {
+          "bytes": 892789,
+          "filename": "01-image.jpg",
+          "height": 3072,
+          "mime_type": "image/jpeg",
+          "sha256": "41a12b2840b9b3f8767923a40171e1d2d2046eed1a494da2261c910276fceb88",
+          "type": "image",
+          "width": 4096
+        },
+        {
+          "bytes": 40994,
+          "filename": "01-thumbnail.webp",
+          "height": 480,
+          "mime_type": "image/webp",
+          "sha256": "a926ac2574a22676efcdf4192c202369e174516760ada3fa78c74b93fe1128c5",
+          "type": "thumbnail",
+          "width": 640
+        }
+      ],
+      "index": 1,
+      "kind": "image"
+    },
+    {
+      "assets": [
+        {
+          "bytes": 152216,
+          "filename": "02-image.jpg",
+          "height": 1200,
+          "mime_type": "image/jpeg",
+          "sha256": "b59805c308787df629fd7d2e4a3b68503827ac9c02a3cd0714e73cee14c195a5",
+          "type": "image",
+          "width": 1600
+        },
+        {
+          "bytes": 36784,
+          "filename": "02-thumbnail.webp",
+          "height": 480,
+          "mime_type": "image/webp",
+          "sha256": "5217fee5c6ad0aeb3ce1818e8f45e0201d1d6837836f851568559efe200951e5",
+          "type": "thumbnail",
+          "width": 640
+        }
+      ],
+      "index": 2,
+      "kind": "image"
+    }
+  ],
+  "music": null,
+  "pk": "4042602672284734044",
+  "published_at_taipei": "2026-12-01T22:36:54+08:00",
+  "published_at_utc": "2026-12-01T14:36:54Z",
+  "schema_version": 2,
+  "shared_post": null,
+  "text": null
+}
