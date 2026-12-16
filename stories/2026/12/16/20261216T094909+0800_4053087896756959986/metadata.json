@@ -1,0 +1,40 @@
+{
+  "caption": null,
+  "has_audio": false,
+  "has_image": true,
+  "has_video": false,
+  "item_type": "story",
+  "media": [
+    {
+      "assets": [
+        {
+          "bytes": 230763,
+          "filename": "01-image.jpg",
+          "height": 2346,
+          "mime_type": "image/jpeg",
+          "sha256": "b66a8343f8b183fc31fd403e793f38e61bf04deb01bdb0e446e4f8cd5266cce6",
+          "type": "image",
+          "width": 1320
+        },
+        {
+          "bytes": 22978,
+          "filename": "01-thumbnail.webp",
+          "height": 640,
+          "mime_type": "image/webp",
+          "sha256": "303c5c84e3346985d9de46f896ce6c00f9db916630bb1ce1d47b71ba801bb421",
+          "type": "thumbnail",
+          "width": 360
+        }
+      ],
+      "index": 1,
+      "kind": "image"
+    }
+  ],
+  "music": null,
+  "pk": "4053087896756959986",
+  "published_at_taipei": "2026-12-16T09:49:09+08:00",
+  "published_at_utc": "2026-12-16T01:49:09Z",
+  "schema_version": 2,
+  "shared_post": null,
+  "text": null
+}
