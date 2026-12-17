@@ -1,0 +1,40 @@
+{
+  "caption": "My travel show, J-Style Trip Season 4, is now up on Jay Chou’s YouTube channel. Go check it out! \n#youtube #jstyletrip #worldtour #chromehearts",
+  "has_audio": false,
+  "has_image": true,
+  "has_video": false,
+  "item_type": "post",
+  "media": [
+    {
+      "assets": [
+        {
+          "bytes": 1292241,
+          "filename": "01-image.jpg",
+          "height": 4096,
+          "mime_type": "image/jpeg",
+          "sha256": "f13cca9efde3fae75ec20fcadd4e1be5f7fb6747517c0ae2c9e1d0f71f49e010",
+          "type": "image",
+          "width": 3072
+        },
+        {
+          "bytes": 68582,
+          "filename": "01-thumbnail.webp",
+          "height": 640,
+          "mime_type": "image/webp",
+          "sha256": "87fff8620e06c7b235906238b30065a6eff147b4a20aa57fa549874f92ae0f58",
+          "type": "thumbnail",
+          "width": 480
+        }
+      ],
+      "index": 1,
+      "kind": "image"
+    }
+  ],
+  "music": null,
+  "pk": "4051733419272339890",
+  "published_at_taipei": "2026-12-14T14:12:41+08:00",
+  "published_at_utc": "2026-12-14T06:12:41Z",
+  "schema_version": 2,
+  "shared_post": null,
+  "text": null
+}
