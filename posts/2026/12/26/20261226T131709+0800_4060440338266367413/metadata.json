@@ -1,0 +1,64 @@
+{
+  "caption": "昨天我們的「我美嗎」女士  看到聖誕老公公出現  馬上二話不說衝過去擁抱  然後開心的牽著聖誕老公公走過來  把剛剛阿姨叔叔送給「我美嗎」女士自己的聖誕禮物  又通通送給聖誕老公公了🎅😜",
+  "has_audio": false,
+  "has_image": true,
+  "has_video": false,
+  "item_type": "post",
+  "media": [
+    {
+      "assets": [
+        {
+          "bytes": 127338,
+          "filename": "01-image.jpg",
+          "height": 1649,
+          "mime_type": "image/jpeg",
+          "sha256": "bcd8b1816d912c30aadf799895b78a3d8432bed77e0e28d9802d8c1d0d4f1dd6",
+          "type": "image",
+          "width": 1237
+        },
+        {
+          "bytes": 28170,
+          "filename": "01-thumbnail.webp",
+          "height": 640,
+          "mime_type": "image/webp",
+          "sha256": "edabb9e5a3f008a6bafca97cbe7c10d8fd226a31d9973a13d5f9f26a8df9de23",
+          "type": "thumbnail",
+          "width": 480
+        }
+      ],
+      "index": 1,
+      "kind": "image"
+    },
+    {
+      "assets": [
+        {
+          "bytes": 156160,
+          "filename": "02-image.jpg",
+          "height": 1694,
+          "mime_type": "image/jpeg",
+          "sha256": "ab1b05fba95c17c4f2ad9568ac21be9c1e2b2310945b1cdc55c2b70f6e4feca3",
+          "type": "image",
+          "width": 1271
+        },
+        {
+          "bytes": 33426,
+          "filename": "02-thumbnail.webp",
+          "height": 640,
+          "mime_type": "image/webp",
+          "sha256": "db943e2dfc36f099fed97f4cef56ad131527831234f30ed85ec27a5f51d20bd1",
+          "type": "thumbnail",
+          "width": 480
+        }
+      ],
+      "index": 2,
+      "kind": "image"
+    }
+  ],
+  "music": null,
+  "pk": "4060440338266367413",
+  "published_at_taipei": "2026-12-26T13:17:09+08:00",
+  "published_at_utc": "2026-12-26T05:17:09Z",
+  "schema_version": 2,
+  "shared_post": null,
+  "text": null
+}
